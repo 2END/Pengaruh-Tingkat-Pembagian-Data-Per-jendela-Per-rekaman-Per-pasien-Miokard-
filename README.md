@@ -1,8 +1,13 @@
-# Pengaruh Tingkat Pembagian Data terhadap Kinerja Deteksi Infark Miokard (PTBDB)
+# Pengaruh Tingkat Pembagian Data ( Per-jendela, Per-rekaman, Per-pasien, Per-detak) terhadap kinerja Deteksi Infark Miokard pada PTB Diagnostic ECG Database : Evaluasi Terkontrol
 
-Repositori kerja Judul 1 gabungan: seberapa besar kinerja deteksi infark miokard (MI) menggelembung ketika data dibagi per segmen (detak atau jendela) atau per rekaman dibandingkan per pasien, pada PTB Diagnostic ECG Database, dengan model, praproses, dan jumlah ulangan yang sama.
+Repositori kerja Judul 1 gabungan: seberapa besar kinerja deteksi infark miokard (MI) menggelembung ketika data dibagi per segmen (detak atau jendela) atau per rekaman dibandingkan per pasien, pada PTB Diagnostic ECG Database, dengan model, praproses, dan jumlah ulangan yang sama. Temu mingguan: Rabu 10.00.
 
-Pelaksana: Andra, Amorita, Yohana. Pembimbing: lihat pemilik repositori. Temu mingguan: Rabu 10.00.
+## Pembagian tugas
+| Pelaksana | Jalur | Tugas |
+|---|---|---|
+| Amorita S. Zendrato | 1. Data dan kode | Olah data, pipeline, konfigurasi |
+| Andra Hendarto | 2. Literatur dan rujukan | Mengumpulkan kata kunci yang berhubungan dengan judul di Mendeley; tabel ekstraksi literatur |
+| Yohana Simbolon | 3. Dokumentasi dan jurnal | Penjurnalan dan dokumentasi |
 
 ## Yang TIDAK ada di repositori ini
 - **Data mentah** (`.mat`, `.hea`, `.dat`). Data dibaca dari luar repositori; atur lokasinya lewat variabel lingkungan `PTBDB_DIR` (menunjuk ke `Training_PTB`). Jangan menyalin data ke sini.
