@@ -1,0 +1,24 @@
+# Data mentah tidak boleh masuk repo (dibaca dari luar repo lewat PTBDB_DIR)
+sumber-data/
+Training_PTB/
+*.mat
+*.dat
+*.hea
+*.csv.gz
+# Rahasia
+.env
+.env.*
+*.pem
+*token*
+.kaggle/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# macOS
+.DS_Store
+# Artefak model besar (simpan bobot di luar repo)
+*.pt
+*.pth
+*.h5
