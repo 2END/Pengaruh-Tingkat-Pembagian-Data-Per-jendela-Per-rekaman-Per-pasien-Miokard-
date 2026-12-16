@@ -42,10 +42,11 @@ HASIL VERIFIKASI : TIDAK COCOK
 ---
 
 ## 5. Hasil Uji Sampel Rekaman (S0001)
-Nama rekaman : S0001
-Jumlah lead  : 12
-Nama lead    : 'I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'
-Laju sampel  : 1000 Hz
-Panjang data : 38400 sampel 
+ -Nama rekaman : S0001
+ -Jumlah lead  : 12
+ -Nama lead    : 'I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'
+ -Laju sampel  : 1000 Hz
+ -Panjang data : 38400 sampel 
+
 
 ---
