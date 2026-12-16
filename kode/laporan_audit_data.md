@@ -14,7 +14,7 @@
     
 ## 2. Verifikasi Hash Gabungan (SHA-256)
 Saya sudah menjalankan perintah dalam direktori `Training_PTB` menggunakan Git Bash:
-```bash
+bash
 find . -type f \(-name '*.hea' -o -name '*.mat'\) | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256
 
 Nilai yang dari bapak yaitu : 431d9ce6c02d6a581efcb609945201e8b04b0a783c4a59fbd41f0189c6ed20fc
@@ -25,7 +25,9 @@ Nilai uji pembanding sha256sum : 213e908c4ff97b5aeca9a92578ecea75e5b33e67d7a1a20
 
 HASIL VERIFIKASI : TIDAK COCOK
 
-## 3. Pemetaan Pasien
+---
+
+## 3. Pemetaan Pasien   
  - Total Baris Rekaman 516 baris (S0001 – S0516)
  - Distribusi pasien unik: 148 pasien Infark Miokard (MI), 52 pasien kontrol sehat (HC), dan 62 pasien kategori other (total 262 pasien unik)
  -Verifikasi sinyal (signal_verified=1): 20 baris terkonfirmasi.
@@ -38,7 +40,7 @@ HASIL VERIFIKASI : TIDAK COCOK
 ## 5. Hasil Uji Sampel Rekaman (S0001)
 Nama rekaman : S0001
 Jumlah lead  : 12
-Nama lead    : ['I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6']
+Nama lead    : 'I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'
 Laju sampel  : 1000 Hz
 Panjang data : 38400 sampel 
 
