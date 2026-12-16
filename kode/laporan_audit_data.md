@@ -32,10 +32,14 @@ HASIL VERIFIKASI : TIDAK COCOK
  - Distribusi pasien unik: 148 pasien Infark Miokard (MI), 52 pasien kontrol sehat (HC), dan 62 pasien kategori other (total 262 pasien unik)
  -Verifikasi sinyal (signal_verified=1): 20 baris terkonfirmasi.
 
+---
+
 ## 4. Lingkungan Python (uv)
 -Manajemen lingkungan: uv (tercatat pada kode/pyproject.toml, kode/uv.lock, dan kode/.python-version)
 -Versi Python: Python 3.12
 -Pustaka utama terpasang: wfdb, scipy, numpy, pandas (belum ada kode model; protokol eksperimen belum dibekukan).
+
+---
 
 ## 5. Hasil Uji Sampel Rekaman (S0001)
 Nama rekaman : S0001
@@ -44,3 +48,4 @@ Nama lead    : 'I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V
 Laju sampel  : 1000 Hz
 Panjang data : 38400 sampel 
 
+---
